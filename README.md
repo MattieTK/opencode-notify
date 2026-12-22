@@ -1,5 +1,8 @@
 # opencode-notify
 
+> [!IMPORTANT]
+> This plugin has moved to [MattieTK/opencode-plugins](https://github.com/MattieTK/opencode-plugins/tree/main/packages/notify). The npm package is still `opencode-notify`, so you don't need to change anything. Please open issues and pull requests there.
+
 System popups with actionable buttons for Opencode. When Opencode needs permission or has a question, you'll receive a popup you can respond to directly – no need to switch back to the terminal.
 
 ## Features
