@@ -1,0 +1,122 @@
+{
+  "1.1.50": {
+    "loader": "v1-main",
+    "permission": [
+      {"type": "permission.asked", "properties": {"id": "per_29b53fa590014Yf87ijJ4JfhaM", "sessionID": "ses_d64ac05eeffesPruGUPwxtRGCG", "permission": "bash", "patterns": ["echo compat"], "metadata": {}, "always": ["echo *"], "tool": {"messageID": "msg_29b53fa390019NPamJ0OToSFqP", "callID": "call_2_0"}}},
+      {"type": "message.part.updated", "properties": {"part": {"id": "prt_29b53faf3002Ianf5hY22ktFG6", "sessionID": "ses_d64ac05eeffesPruGUPwxtRGCG", "messageID": "msg_29b53fa390019NPamJ0OToSFqP", "type": "tool", "callID": "call_2_0", "tool": "bash", "state": {"status": "pending", "input": {}, "raw": ""}}}},
+      {"type": "message.part.updated", "properties": {"part": {"id": "prt_29b53faf3002Ianf5hY22ktFG6", "sessionID": "ses_d64ac05eeffesPruGUPwxtRGCG", "messageID": "msg_29b53fa390019NPamJ0OToSFqP", "type": "tool", "callID": "call_2_0", "tool": "bash", "state": {"status": "running", "input": {"command": "echo compat", "description": "Print a word"}, "time": {"start": 1797902301940}}}}},
+      {"type": "permission.replied", "properties": {"sessionID": "ses_d64ac05eeffesPruGUPwxtRGCG", "requestID": "per_29b53fa590014Yf87ijJ4JfhaM", "reply": "once"}}
+    ],
+    "question": [
+      {"type": "question.asked", "properties": {"id": "que_29b540d95001yrszE074Scq7Hl", "sessionID": "ses_d64abf2a3ffezvOoJEewkpY6s3", "questions": [{"question": "Which colour?", "header": "Colour", "options": [{"label": "Red", "description": "warm"}, {"label": "Blue", "description": "cool"}]}], "tool": {"messageID": "msg_29b540d86001JtZErZYNzh551J", "callID": "call_2_0"}}},
+      {"type": "message.part.updated", "properties": {"part": {"id": "prt_29b540dc1001YZQK2Cy1s70qf1", "sessionID": "ses_d64abf2a3ffezvOoJEewkpY6s3", "messageID": "msg_29b540d86001JtZErZYNzh551J", "type": "tool", "callID": "call_2_0", "tool": "question", "state": {"status": "pending", "input": {}, "raw": ""}}}},
+      {"type": "message.part.updated", "properties": {"part": {"id": "prt_29b540dc1001YZQK2Cy1s70qf1", "sessionID": "ses_d64abf2a3ffezvOoJEewkpY6s3", "messageID": "msg_29b540d86001JtZErZYNzh551J", "type": "tool", "callID": "call_2_0", "tool": "question", "state": {"status": "running", "input": {"questions": [{"question": "Which colour?", "header": "Colour", "options": [{"label": "Red", "description": "warm"}, {"label": "Blue", "description": "cool"}]}]}, "time": {"start": 1797902306753}}}}},
+      {"type": "question.replied", "properties": {"sessionID": "ses_d64abf2a3ffezvOoJEewkpY6s3", "requestID": "que_29b540d95001yrszE074Scq7Hl", "answers": [["Red"]]}}
+    ]
+  },
+  "1.4.0": {
+    "loader": "v1-server",
+    "permission": [
+      {"type": "message.part.updated", "properties": {"sessionID": "ses_d64ab1f79ffeqtoC2FpseawH4W", "part": {"id": "prt_29b54e168001Ja8gPbfddZojf0", "messageID": "msg_29b54e0dd001PhnzZlnxwXZaCE", "sessionID": "ses_d64ab1f79ffeqtoC2FpseawH4W", "type": "tool", "tool": "bash", "callID": "call_2_0", "state": {"status": "pending", "input": {}, "raw": ""}}, "time": 1797902360936}},
+      {"type": "message.part.updated", "properties": {"sessionID": "ses_d64ab1f79ffeqtoC2FpseawH4W", "part": {"id": "prt_29b54e168001Ja8gPbfddZojf0", "messageID": "msg_29b54e0dd001PhnzZlnxwXZaCE", "sessionID": "ses_d64ab1f79ffeqtoC2FpseawH4W", "type": "tool", "tool": "bash", "callID": "call_2_0", "state": {"status": "running", "input": {"command": "echo compat", "description": "Print a word"}, "time": {"start": 1797902360938}}}, "time": 1797902360938}},
+      {"type": "permission.asked", "properties": {"id": "per_29b54e17b001P5Ag8M2a71OZvl", "permission": "bash", "patterns": ["echo compat"], "always": ["echo *"], "metadata": {}, "sessionID": "ses_d64ab1f79ffeqtoC2FpseawH4W", "tool": {"messageID": "msg_29b54e0dd001PhnzZlnxwXZaCE", "callID": "call_2_0"}}},
+      {"type": "permission.replied", "properties": {"sessionID": "ses_d64ab1f79ffeqtoC2FpseawH4W", "requestID": "per_29b54e17b001P5Ag8M2a71OZvl", "reply": "once"}}
+    ],
+    "question": [
+      {"type": "message.part.updated", "properties": {"sessionID": "ses_d64aa7272ffepEGb2maNmCL3OZ", "part": {"id": "prt_29b558e65001754eRAoA6FmMyD", "messageID": "msg_29b558de9001VzS2I88SXiXXSo", "sessionID": "ses_d64aa7272ffepEGb2maNmCL3OZ", "type": "tool", "tool": "question", "callID": "call_2_0", "state": {"status": "pending", "input": {}, "raw": ""}}, "time": 1797902405221}},
+      {"type": "question.asked", "properties": {"id": "que_29b558e67001IrWqfjWPQLjIOv", "sessionID": "ses_d64aa7272ffepEGb2maNmCL3OZ", "questions": [{"question": "Which colour?", "header": "Colour", "options": [{"label": "Red", "description": "warm"}, {"label": "Blue", "description": "cool"}]}], "tool": {"messageID": "msg_29b558de9001VzS2I88SXiXXSo", "callID": "call_2_0"}}},
+      {"type": "message.part.updated", "properties": {"sessionID": "ses_d64aa7272ffepEGb2maNmCL3OZ", "part": {"id": "prt_29b558e65001754eRAoA6FmMyD", "messageID": "msg_29b558de9001VzS2I88SXiXXSo", "sessionID": "ses_d64aa7272ffepEGb2maNmCL3OZ", "type": "tool", "tool": "question", "callID": "call_2_0", "state": {"status": "running", "input": {"questions": [{"question": "Which colour?", "header": "Colour", "options": [{"label": "Red", "description": "warm"}, {"label": "Blue", "description": "cool"}]}]}, "time": {"start": 1797902405223}}}, "time": 1797902405223}},
+      {"type": "question.replied", "properties": {"sessionID": "ses_d64aa7272ffepEGb2maNmCL3OZ", "requestID": "que_29b558e67001IrWqfjWPQLjIOv", "answers": [["Red"]]}}
+    ]
+  },
+  "1.18.31": {
+    "loader": "v1-server",
+    "permission": [
+      {"id": "evt_29b54c43f001pzRByBCB7k9cPO", "type": "message.part.updated", "properties": {"sessionID": "ses_d64ab3fecffeSh3ryPOLma6lle", "part": {"id": "prt_29b54c43f001z5QzwTC6nmarZ2", "messageID": "msg_29b54c136001Me85nbtYHyajr5", "sessionID": "ses_d64ab3fecffeSh3ryPOLma6lle", "type": "tool", "tool": "bash", "callID": "call_2_0", "state": {"status": "pending", "input": {}, "raw": ""}}, "time": 1797902353471}},
+      {"id": "evt_29b54c443001rihnV9BNQeKIGC", "type": "message.part.updated", "properties": {"sessionID": "ses_d64ab3fecffeSh3ryPOLma6lle", "part": {"type": "tool", "tool": "bash", "callID": "call_2_0", "state": {"status": "running", "input": {"command": "echo compat", "description": "Print a word"}, "time": {"start": 1797902353475}}, "id": "prt_29b54c43f001z5QzwTC6nmarZ2", "sessionID": "ses_d64ab3fecffeSh3ryPOLma6lle", "messageID": "msg_29b54c136001Me85nbtYHyajr5"}, "time": 1797902353475}},
+      {"id": "evt_29b54c456002tYqs2oBnxmZ5HO", "type": "permission.asked", "properties": {"id": "per_29b54c4560019Wt9uqaAQx8DxK", "sessionID": "ses_d64ab3fecffeSh3ryPOLma6lle", "permission": "bash", "patterns": ["echo compat"], "metadata": {"command": "echo compat"}, "always": ["echo *"], "tool": {"messageID": "msg_29b54c136001Me85nbtYHyajr5", "callID": "call_2_0"}}},
+      {"id": "evt_29b54ca1b001u6jvBWECm3SDum", "type": "permission.replied", "properties": {"sessionID": "ses_d64ab3fecffeSh3ryPOLma6lle", "requestID": "per_29b54c4560019Wt9uqaAQx8DxK", "reply": "once"}}
+    ],
+    "question": [
+      {"id": "evt_29b57c4dc0019m19CdPjQf1FJ0", "type": "message.part.updated", "properties": {"sessionID": "ses_d64a83efcffeHxwqJqdvroWARd", "part": {"id": "prt_29b57c4dc001yWGqU1Zy0bV5ER", "messageID": "msg_29b57c23b0013pyNbDwTDWkWlR", "sessionID": "ses_d64a83efcffeHxwqJqdvroWARd", "type": "tool", "tool": "question", "callID": "call_2_0", "state": {"status": "pending", "input": {}, "raw": ""}}, "time": 1797902550236}},
+      {"id": "evt_29b57c4df002L9Yw1NNDfmx2Aq", "type": "question.asked", "properties": {"id": "que_29b57c4df001XT2tGYVcDfv11h", "sessionID": "ses_d64a83efcffeHxwqJqdvroWARd", "questions": [{"question": "Which colour?", "header": "Colour", "options": [{"label": "Red", "description": "warm"}, {"label": "Blue", "description": "cool"}]}], "tool": {"messageID": "msg_29b57c23b0013pyNbDwTDWkWlR", "callID": "call_2_0"}}},
+      {"id": "evt_29b57c4e0001jC65MyWMb4sVEK", "type": "message.part.updated", "properties": {"sessionID": "ses_d64a83efcffeHxwqJqdvroWARd", "part": {"type": "tool", "tool": "question", "callID": "call_2_0", "state": {"status": "running", "input": {"questions": [{"question": "Which colour?", "header": "Colour", "options": [{"label": "Red", "description": "warm"}, {"label": "Blue", "description": "cool"}]}]}, "time": {"start": 1797902550240}}, "id": "prt_29b57c4dc001yWGqU1Zy0bV5ER", "sessionID": "ses_d64a83efcffeHxwqJqdvroWARd", "messageID": "msg_29b57c23b0013pyNbDwTDWkWlR"}, "time": 1797902550240}},
+      {"id": "evt_29b58ac84001ST8AGbBJM6NU5f", "type": "question.replied", "properties": {"sessionID": "ses_d64a83efcffeHxwqJqdvroWARd", "requestID": "que_29b57c4df001XT2tGYVcDfv11h", "answers": [["Red"]]}}
+    ]
+  },
+  "1.19.6": {
+    "loader": "v1-server",
+    "permission": [
+      {"id": "evt_29b56f7e70011cyP4v93EROwqB", "type": "message.part.updated", "properties": {"sessionID": "ses_d64a90b03ffesIcSGeO0l0qGD4", "part": {"id": "prt_29b56f7e7001R6wYqez5VWWGdX", "messageID": "msg_29b56f5a0001krXJGV4yEr3HoM", "sessionID": "ses_d64a90b03ffesIcSGeO0l0qGD4", "type": "tool", "tool": "bash", "callID": "call_2_0", "state": {"status": "pending", "input": {}, "raw": ""}}, "time": 1797902497767}},
+      {"id": "evt_29b56f7ea001lopEpBgFPFQXYx", "type": "message.part.updated", "properties": {"sessionID": "ses_d64a90b03ffesIcSGeO0l0qGD4", "part": {"type": "tool", "tool": "bash", "callID": "call_2_0", "state": {"status": "running", "input": {"command": "echo compat", "description": "Print a word"}, "time": {"start": 1797902497770}}, "id": "prt_29b56f7e7001R6wYqez5VWWGdX", "sessionID": "ses_d64a90b03ffesIcSGeO0l0qGD4", "messageID": "msg_29b56f5a0001krXJGV4yEr3HoM"}, "time": 1797902497770}},
+      {"id": "evt_29b56f7f9002GDRBzUYjaWaFKx", "type": "permission.asked", "properties": {"id": "per_29b56f7f9001q22pgIpKvSvSpV", "sessionID": "ses_d64a90b03ffesIcSGeO0l0qGD4", "permission": "bash", "patterns": ["echo compat"], "metadata": {"command": "echo compat"}, "always": ["echo *"], "tool": {"messageID": "msg_29b56f5a0001krXJGV4yEr3HoM", "callID": "call_2_0"}}},
+      {"id": "evt_29b56fd540015lHJutxh0lIEw8", "type": "permission.replied", "properties": {"sessionID": "ses_d64a90b03ffesIcSGeO0l0qGD4", "requestID": "per_29b56f7f9001q22pgIpKvSvSpV", "reply": "once"}}
+    ],
+    "question": [
+      {"id": "evt_29b579f01001O2vINa4ItHTEwx", "type": "message.part.updated", "properties": {"sessionID": "ses_d64a863d4ffekg3hx26pMh3ObK", "part": {"id": "prt_29b579f000015TtwEgV0aLq8fW", "messageID": "msg_29b579cce001orflW4Wl2ANdK8", "sessionID": "ses_d64a863d4ffekg3hx26pMh3ObK", "type": "tool", "tool": "question", "callID": "call_2_0", "state": {"status": "pending", "input": {}, "raw": ""}}, "time": 1797902540545}},
+      {"id": "evt_29b579f02002ROY2MEDVJN7VpS", "type": "question.asked", "properties": {"id": "que_29b579f02001k80HPQ2nOuoMng", "sessionID": "ses_d64a863d4ffekg3hx26pMh3ObK", "questions": [{"question": "Which colour?", "header": "Colour", "options": [{"label": "Red", "description": "warm"}, {"label": "Blue", "description": "cool"}]}], "tool": {"messageID": "msg_29b579cce001orflW4Wl2ANdK8", "callID": "call_2_0"}}},
+      {"id": "evt_29b579f03001OP1vDcCK2w81CN", "type": "message.part.updated", "properties": {"sessionID": "ses_d64a863d4ffekg3hx26pMh3ObK", "part": {"type": "tool", "tool": "question", "callID": "call_2_0", "state": {"status": "running", "input": {"questions": [{"question": "Which colour?", "header": "Colour", "options": [{"label": "Red", "description": "warm"}, {"label": "Blue", "description": "cool"}]}]}, "time": {"start": 1797902540547}}, "id": "prt_29b579f000015TtwEgV0aLq8fW", "sessionID": "ses_d64a863d4ffekg3hx26pMh3ObK", "messageID": "msg_29b579cce001orflW4Wl2ANdK8"}, "time": 1797902540547}},
+      {"id": "evt_29b57b3870019oUZWyrNa9m2nT", "type": "question.replied", "properties": {"sessionID": "ses_d64a863d4ffekg3hx26pMh3ObK", "requestID": "que_29b579f02001k80HPQ2nOuoMng", "answers": [["Red"]]}}
+    ]
+  },
+  "2.0.0": {
+    "loader": "v2",
+    "permission": [
+      {"id": "evt_29b56f33e001d91gBXIiwtFj6F", "created": 1797902496574, "type": "session.execution.started", "data": {"sessionID": "ses_d64aa572dffemWa7Nvyzzj6Ypv"}, "durable": {"aggregateID": "ses_d64aa572dffemWa7Nvyzzj6Ypv", "seq": 2, "version": 1}},
+      {"id": "evt_29b56f3d50023gIkHCbFugwBGB", "created": 1797902496725, "type": "permission.asked", "data": {"id": "per_29b56f3d5001PpfS10QuxXwTlZ", "sessionID": "ses_d64aa572dffemWa7Nvyzzj6Ypv", "action": "shell", "resources": ["echo compat"], "save": ["echo *"], "source": {"type": "tool", "messageID": "msg_29b56f3530010D1p81LAawwu2g", "id": "call_2_0"}}},
+      {"id": "evt_29b57084f001QlQ0sTDdGbvazk", "created": 1797902501967, "type": "permission.replied", "data": {"sessionID": "ses_d64aa572dffemWa7Nvyzzj6Ypv", "requestID": "per_29b56f3d5001PpfS10QuxXwTlZ", "reply": "once"}},
+      {"id": "evt_29b5708f5002hTN8NmzM8irkBI", "created": 1797902502133, "type": "session.execution.succeeded", "data": {"sessionID": "ses_d64aa572dffemWa7Nvyzzj6Ypv"}, "durable": {"aggregateID": "ses_d64aa572dffemWa7Nvyzzj6Ypv", "seq": 19, "version": 1}}
+    ],
+    "question": [
+      {"id": "evt_29b58145c001xrmAtghL87sKmM", "created": 1797902570588, "type": "session.execution.started", "data": {"sessionID": "ses_d64a8f248ffe1l2ktPFhSNfAua"}, "durable": {"aggregateID": "ses_d64a8f248ffe1l2ktPFhSNfAua", "seq": 2, "version": 1}},
+      {"id": "evt_29b5814b6002JCargOW3hQ9ksI", "created": 1797902570678, "type": "form.created", "data": {"form": {"id": "frm_29b5814b6001QPRZzrFprnSVn9", "sessionID": "ses_d64a8f248ffe1l2ktPFhSNfAua", "title": "Questions", "metadata": {"kind": "question", "tool": {"messageID": "msg_29b58146d001KdpS0cXr4v6NW6", "id": "call_2_0"}}, "fields": [{"key": "q0", "title": "Colour", "description": "Which colour?", "type": "string", "options": [{"value": "Red", "label": "Red", "description": "warm"}, {"value": "Blue", "label": "Blue", "description": "cool"}], "custom": true}]}}},
+      {"id": "evt_29b582944001NzkJX7dyQRCGZL", "created": 1797902575940, "type": "form.replied", "data": {"id": "frm_29b5814b6001QPRZzrFprnSVn9", "sessionID": "ses_d64a8f248ffe1l2ktPFhSNfAua", "answer": {"q0": "Red"}}},
+      {"id": "evt_29b5829d6001PLAW0kqtdX2DQo", "created": 1797902576086, "type": "session.execution.succeeded", "data": {"sessionID": "ses_d64a8f248ffe1l2ktPFhSNfAua"}, "durable": {"aggregateID": "ses_d64a8f248ffe1l2ktPFhSNfAua", "seq": 19, "version": 1}}
+    ]
+  },
+  "2.0.31": {
+    "loader": "v2",
+    "permission": [
+      {"id": "evt_29b58ba140016nQ1bN4d2cR6xb", "created": 1797902613012, "type": "session.execution.started", "data": {"sessionID": "ses_d64a84872ffe8KKuaFCBBR8S58"}, "durable": {"aggregateID": "ses_d64a84872ffe8KKuaFCBBR8S58", "seq": 2, "version": 1}},
+      {"id": "evt_29b58ba7f002k0dmkmEVmvNp1B", "created": 1797902613119, "type": "permission.asked", "data": {"id": "per_29b58ba7f001ONAwSHBBOnkvQo", "sessionID": "ses_d64a84872ffe8KKuaFCBBR8S58", "action": "shell", "resources": ["echo compat"], "save": ["echo *"], "source": {"type": "tool", "messageID": "msg_29b58ba22001ixoQQ4mPwrEBU1", "id": "call_1_0"}}},
+      {"id": "evt_29b58cf29001bk8BDuyEr2H6q6", "created": 1797902618409, "type": "permission.replied", "data": {"sessionID": "ses_d64a84872ffe8KKuaFCBBR8S58", "requestID": "per_29b58ba7f001ONAwSHBBOnkvQo", "reply": "once"}},
+      {"id": "evt_29b58cf68001JEti7Pip724I5U", "created": 1797902618472, "type": "session.execution.succeeded", "data": {"sessionID": "ses_d64a84872ffe8KKuaFCBBR8S58"}, "durable": {"aggregateID": "ses_d64a84872ffe8KKuaFCBBR8S58", "seq": 19, "version": 1}}
+    ],
+    "question": [
+      {"id": "evt_29b59d916001sDDxNV5JkbBHl3", "created": 1797902686486, "type": "session.execution.started", "data": {"sessionID": "ses_d64a72e42ffetP0FLkgH0d2AnF"}, "durable": {"aggregateID": "ses_d64a72e42ffetP0FLkgH0d2AnF", "seq": 2, "version": 1}},
+      {"id": "evt_29b59d974002YhaoLenuVSgwZU", "created": 1797902686580, "type": "form.created", "data": {"form": {"id": "frm_29b59d974001PIXdjQ7oSms3bh", "sessionID": "ses_d64a72e42ffetP0FLkgH0d2AnF", "title": "Questions", "metadata": {"kind": "question", "tool": {"messageID": "msg_29b59d9200013QbrrWlHydEjO5", "id": "call_1_0"}}, "fields": [{"key": "q0", "title": "Colour", "description": "Which colour?", "type": "string", "options": [{"value": "Red", "label": "Red", "description": "warm"}, {"value": "Blue", "label": "Blue", "description": "cool"}], "custom": true}]}}},
+      {"id": "evt_29b59edfc001eYjJd09xYeogn5", "created": 1797902691836, "type": "form.replied", "data": {"id": "frm_29b59d974001PIXdjQ7oSms3bh", "sessionID": "ses_d64a72e42ffetP0FLkgH0d2AnF", "answer": {"q0": "Red"}}},
+      {"id": "evt_29b59ee3e0010MLp6JpSJSZzMc", "created": 1797902691902, "type": "session.execution.succeeded", "data": {"sessionID": "ses_d64a72e42ffetP0FLkgH0d2AnF"}, "durable": {"aggregateID": "ses_d64a72e42ffetP0FLkgH0d2AnF", "seq": 19, "version": 1}}
+    ]
+  },
+  "2.4.1": {
+    "loader": "v2",
+    "permission": [
+      {"id": "evt_29b593395001nZzoNUOB2TbdXd", "created": 1797902644117, "type": "session.execution.started", "data": {"sessionID": "ses_d64a7d3f4ffeEkWtiKq7n2Rob4"}, "durable": {"aggregateID": "ses_d64a7d3f4ffeEkWtiKq7n2Rob4", "seq": 2, "version": 1}},
+      {"id": "evt_29b5933c7002XTgJlVMRkU0OWb", "created": 1797902644167, "type": "permission.asked", "data": {"id": "per_29b5933c7001rc4KjXTDPgDCqZ", "sessionID": "ses_d64a7d3f4ffeEkWtiKq7n2Rob4", "action": "shell", "resources": ["echo compat"], "save": ["echo *"], "source": {"type": "tool", "messageID": "msg_29b59339f001fnDF1pQ2uf0uX1", "id": "call_1_0"}}},
+      {"id": "evt_29b594878001YdhdUfojk5LQ5W", "created": 1797902649464, "type": "permission.replied", "data": {"sessionID": "ses_d64a7d3f4ffeEkWtiKq7n2Rob4", "requestID": "per_29b5933c7001rc4KjXTDPgDCqZ", "reply": "once"}},
+      {"id": "evt_29b594919001yEoTswhOVXDNLO", "created": 1797902649625, "type": "session.execution.succeeded", "data": {"sessionID": "ses_d64a7d3f4ffeEkWtiKq7n2Rob4"}, "durable": {"aggregateID": "ses_d64a7d3f4ffeEkWtiKq7n2Rob4", "seq": 21, "version": 1}}
+    ],
+    "question": [
+      {"id": "evt_29b5a531c001gXXUD39JUfv8jj", "created": 1797902717724, "type": "session.execution.started", "data": {"sessionID": "ses_d64a6b492ffepUdURoQD1nDvl3"}, "durable": {"aggregateID": "ses_d64a6b492ffepUdURoQD1nDvl3", "seq": 2, "version": 1}},
+      {"id": "evt_29b5a5351002YU98DRo4xALsc1", "created": 1797902717777, "type": "form.created", "data": {"form": {"id": "frm_29b5a5351001TmzP29l5Ifqv7L", "sessionID": "ses_d64a6b492ffepUdURoQD1nDvl3", "title": "Questions", "metadata": {"kind": "question", "tool": {"messageID": "msg_29b5a5327001FXBa2LGIxM3KQR", "id": "call_1_0"}}, "fields": [{"key": "q0", "title": "Colour", "description": "Which colour?", "type": "string", "options": [{"value": "Red", "label": "Red", "description": "warm"}, {"value": "Blue", "label": "Blue", "description": "cool"}], "custom": true}]}}},
+      {"id": "evt_29b5a6801001EMsl612stZENaF", "created": 1797902723073, "type": "form.replied", "data": {"id": "frm_29b5a5351001TmzP29l5Ifqv7L", "sessionID": "ses_d64a6b492ffepUdURoQD1nDvl3", "answer": {"q0": "Red"}}},
+      {"id": "evt_29b5a6822002LZN56i2JX8MNKL", "created": 1797902723106, "type": "session.execution.succeeded", "data": {"sessionID": "ses_d64a6b492ffepUdURoQD1nDvl3"}, "durable": {"aggregateID": "ses_d64a6b492ffepUdURoQD1nDvl3", "seq": 21, "version": 1}}
+    ]
+  },
+  "2.6.6": {
+    "loader": "v2",
+    "permission": [
+      {"id": "evt_29b5af488001pV7FGdgQiLViEU", "created": 1797902759048, "type": "session.execution.started", "data": {"sessionID": "ses_d64a60dfaffejqpQ1Ywob73HHY"}, "durable": {"aggregateID": "ses_d64a60dfaffejqpQ1Ywob73HHY", "seq": 2, "version": 1}},
+      {"id": "evt_29b5af4d9002KHM1II6piOMzND", "created": 1797902759129, "type": "permission.asked", "data": {"id": "per_29b5af4d9001QSEzXrNueeVTgA", "sessionID": "ses_d64a60dfaffejqpQ1Ywob73HHY", "action": "shell", "resources": ["echo compat"], "save": ["echo *"], "source": {"type": "tool", "messageID": "msg_29b5af49c0017Z7b2XkeRbAaHC", "id": "call_2_0"}}},
+      {"id": "evt_29b5b0973001KQ6NmVj9eHogNc", "created": 1797902764403, "type": "permission.replied", "data": {"sessionID": "ses_d64a60dfaffejqpQ1Ywob73HHY", "requestID": "per_29b5af4d9001QSEzXrNueeVTgA", "reply": "once"}},
+      {"id": "evt_29b5b0a1d001rbvT0FcPikULow", "created": 1797902764573, "type": "session.execution.succeeded", "data": {"sessionID": "ses_d64a60dfaffejqpQ1Ywob73HHY"}, "durable": {"aggregateID": "ses_d64a60dfaffejqpQ1Ywob73HHY", "seq": 21, "version": 1}}
+    ],
+    "question": [
+      {"id": "evt_29b470daa001AVuRzTYf1VKNr3", "created": 1797901454762, "type": "session.execution.started", "data": {"sessionID": "ses_d64b9aac0ffeKJ2S6nlzDn8Uqh"}, "durable": {"aggregateID": "ses_d64b9aac0ffeKJ2S6nlzDn8Uqh", "seq": 2, "version": 1}},
+      {"id": "evt_29b470de10028Sc9hSLcmY60I7", "created": 1797901454817, "type": "form.created", "data": {"form": {"id": "frm_29b470de1001d5cXbXO7ddo7b9", "sessionID": "ses_d64b9aac0ffeKJ2S6nlzDn8Uqh", "title": "Questions", "metadata": {"kind": "question", "tool": {"messageID": "msg_29b470db7001XNs6nnjmun9I4g", "id": "call_2"}}, "fields": [{"key": "q0", "title": "Colour", "description": "Which colour?", "type": "string", "options": [{"value": "Red", "label": "Red", "description": "warm"}, {"value": "Blue", "label": "Blue", "description": "cool"}], "custom": true}]}}},
+      {"id": "evt_29b472287001EtIfCcMrFHJN7X", "created": 1797901460103, "type": "form.replied", "data": {"id": "frm_29b470de1001d5cXbXO7ddo7b9", "sessionID": "ses_d64b9aac0ffeKJ2S6nlzDn8Uqh", "answer": {"q0": "Red"}}},
+      {"id": "evt_29b4722ae001e6NVAnI6mglAdS", "created": 1797901460142, "type": "session.execution.succeeded", "data": {"sessionID": "ses_d64b9aac0ffeKJ2S6nlzDn8Uqh"}, "durable": {"aggregateID": "ses_d64b9aac0ffeKJ2S6nlzDn8Uqh", "seq": 21, "version": 1}}
+    ]
+  }
+}
