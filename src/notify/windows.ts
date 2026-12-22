@@ -26,51 +26,50 @@ export class WindowsNotifier implements Notifier {
       throw new Error("powertoast module not available");
     }
 
-    const { Toast } = this.powertoast;
+    const { Toast, isWinRTAvailable } = this.powertoast;
 
     return new Promise((resolve) => {
       const toast = new Toast({
         title: options.title,
         message: options.message,
-        appId: "com.opencode.notify",
-        actions: this.buildToastActions(options.actions),
+        // No `aumid`: ours is not registered, and some Windows versions drop toasts sent with an
+        // unregistered one. powertoast's default is always present.
+        button: this.buildToastButtons(options.actions),
         audio:
           options.sound !== undefined
-            ? { src: this.mapSoundToWindows(options.sound) }
+            ? this.mapSoundToWindows(options.sound)
             : undefined,
       });
 
-      toast.on("activated", (event: { arguments?: string }) => {
-        const action = event.arguments ?? "accept";
+      // powertoast passes the clicked button's launch string, or "" for a click on the toast
+      // body. Only a button may answer a permission request.
+      toast.on("activated", (launch: string) => {
         resolve({
-          action: this.normaliseAction(action),
+          action: launch ? this.normaliseAction(launch) : "view",
           activated: true,
         });
       });
 
-      toast.on("dismissed", (reason: { reason: string }) => {
-        resolve({
-          action: "dismissed",
-          activated: false,
-        });
-      });
+      const dismissed = () => resolve({ action: "dismissed", activated: false });
+      toast.on("dismissed", dismissed);
 
-      toast.show().catch(() => {
-        resolve({ action: "dismissed", activated: false });
-      });
+      // Without WinRT bindings, show() waits for PowerShell to exit, and PowerShell older than 7.1
+      // reports no events at all. Nothing more can arrive by then, so settle the promise.
+      toast.show().then(() => {
+        if (!isWinRTAvailable) dismissed();
+      }, dismissed);
     });
   }
 
-  private buildToastActions(
-    actions?: string[]
-  ): Array<{ content: string; arguments: string }> | undefined {
+  private buildToastButtons(actions?: string[]): ToastButton[] | undefined {
     if (!actions || actions.length === 0) {
       return undefined;
     }
 
     return actions.map((label) => ({
-      content: label,
-      arguments: label.toLowerCase(),
+      text: label,
+      // powertoast treats a plain string as a protocol URI, so the type must be explicit
+      activation: { type: "background", launch: label.toLowerCase() },
     }));
   }
 
@@ -98,22 +97,27 @@ export class WindowsNotifier implements Notifier {
   }
 }
 
+interface ToastButton {
+  text: string;
+  activation: { type: "background"; launch: string };
+}
+
 // Type for the optional powertoast module
 interface PowerToastModule {
+  isWinRTAvailable: boolean;
   Toast: new (options: {
     title: string;
     message: string;
-    appId?: string;
-    actions?: Array<{ content: string; arguments: string }>;
-    audio?: { src: string };
+    button?: ToastButton[];
+    audio?: string;
   }) => {
     on(
       event: "activated",
-      callback: (event: { arguments?: string }) => void
+      callback: (launch: string) => void
     ): void;
     on(
       event: "dismissed",
-      callback: (reason: { reason: string }) => void
+      callback: (reason: string) => void
     ): void;
     show(): Promise<void>;
   };

@@ -30,6 +30,9 @@ export const opencodeNotifyPlugin: Plugin = async ({ client }) => {
   // Track tool calls we've already shown notifications for
   const notifiedToolCalls = new Set<string>();
 
+  // Permission and question request IDs we've already handled, in case the host repeats an event
+  const seenRequests = new Set<string>();
+
   // Only show one notification at a time - user will focus app after first one
   let isShowingNotification = false;
 
@@ -144,6 +147,11 @@ export const opencodeNotifyPlugin: Plugin = async ({ client }) => {
 
         log(`permission.asked: id=${props.id}, permission=${props.permission}, patterns=${props.patterns?.join(", ")}`);
 
+        if (props.id) {
+          if (seenRequests.has(props.id)) return;
+          seenRequests.add(props.id);
+        }
+
         if (shouldSuppress(config, false)) {
           log("Suppressed by config");
           return;
@@ -218,6 +226,66 @@ export const opencodeNotifyPlugin: Plugin = async ({ client }) => {
         } finally {
           isShowingNotification = false;
         }
+        return;
+      }
+
+      // Handle question.asked event
+      // NOTE: This fires once per request, when the question is shown. Matching the "question"
+      // tool in tool.execute.before instead would hold the question back until the popup closes,
+      // because opencode awaits that hook.
+      if (eventType === "question.asked") {
+        hasNotifiedIdle = false;
+
+        const props = (event as { properties: unknown }).properties as {
+          id: string;
+          questions?: Array<{ question?: string }>;
+        };
+
+        log(`question.asked: id=${props.id}`);
+
+        if (seenRequests.has(props.id)) return;
+        seenRequests.add(props.id);
+
+        if (shouldSuppress(config, false)) {
+          log("Suppressed by config");
+          return;
+        }
+
+        if (isTerminalFocused(terminal)) {
+          log("Terminal is focused, skipping");
+          return;
+        }
+
+        if (isShowingNotification) {
+          log("Already showing a notification, skipping");
+          return;
+        }
+
+        isShowingNotification = true;
+
+        try {
+          const result = await dispatcher.showQuestion(
+            props.questions?.[0]?.question ?? "Opencode has a question for you",
+            config.sounds.permission,
+            terminal.bundleId
+          );
+
+          log(`Question result: action=${result.action}, activated=${result.activated}`);
+
+          if (result.activated && config.focusAfterAction && result.action.toLowerCase() !== "dismiss") {
+            focusTerminal(terminal);
+          }
+        } catch (err) {
+          log(`Error showing notification: ${err}`);
+        } finally {
+          isShowingNotification = false;
+        }
+        return;
+      }
+
+      // V2 only: the agent is active again, reset idle notification state
+      if (eventType === "session.execution.started") {
+        hasNotifiedIdle = false;
         return;
       }
 

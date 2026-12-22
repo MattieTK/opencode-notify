@@ -23,7 +23,15 @@ Add the plugin to your Opencode configuration file (`~/.config/opencode/config.j
 }
 ```
 
-The plugin is installed automatically via Bun at startup.
+On OpenCode V2 the key is `plugins`, in `~/.config/opencode/opencode.jsonc`:
+
+```json
+{
+  "plugins": ["opencode-notify"]
+}
+```
+
+The plugin is installed automatically at startup.
 
 ### Platform Dependencies
 
@@ -51,7 +59,7 @@ The plugin will fall back to `notify-send` if D-Bus isn't available, but actions
 
 #### Windows
 
-Requires Windows 10 version 1709 or later. No additional dependencies needed.
+Requires Windows 10 version 1709 or later. Button clicks need PowerShell 7.1 or later (`pwsh`). With Windows PowerShell the popup is shown but clicks are not reported. Some Windows setups do not report clicks even then ([#6](https://github.com/MattieTK/opencode-notify/issues/6)).
 
 ## Configuration
 
@@ -111,7 +119,7 @@ Set `terminal` in config to override if detection fails.
 The plugin hooks into Opencode events:
 
 1. **Permission requests** → Shows popup with Accept/Always/Reject/Dismiss buttons
-2. **Questions** → Shows popup when Opencode asks a question (AskUserQuestion tool) with View/Dismiss buttons
+2. **Questions** → Shows popup when Opencode asks a question with View/Dismiss buttons
 3. **Session errors** → Shows error popup
 4. **Session idle** → Optionally shows popup when the agent stops without requesting input (disabled by default, enable with `notifyOnIdle`). Only fires once per idle period – resets when the agent becomes active again.
 
@@ -136,7 +144,7 @@ When you click a button on a permission popup, the plugin:
 # Install dependencies
 bun install
 
-# Run tests
+# Run tests, including the built package against events recorded from OpenCode 1.x and 2.x
 bun test
 
 # Type check
